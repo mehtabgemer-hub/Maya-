@@ -23,7 +23,7 @@ android.permissions = INTERNET,RECORD_AUDIO,CALL_PHONE,SEND_SMS,ACCESS_FINE_LOCA
 
 android.api = 35
 
-android.minapi = 23
+android.minapi = 24
 
 android.archs = arm64-v8a
 
